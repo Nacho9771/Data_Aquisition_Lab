@@ -1,16 +1,15 @@
 ---
-title: "Deep Work: A Guide I Can Actually Use"
-subtitle: "Choose a method, plan a session, and keep track"
+title: "Book Reflection Blog: Deep Work"
 author: "Connor Gordon"
-categories: [Book reflection, Learning, Productivity]
-description: "What I learned from Cal Newport about making focused work a repeatable habit."
+categories: [Book reflection, Productivity]
+description: "Cal Newport's advice about adapting intense focus habits and removing distraction"
 format:
   html:
     toc: true
     embed-resources: true
 ---
 
-# Book Reflection: *Deep Work* by Cal Newport
+# *Deep Work* by Cal Newport
 
 When choosing a book to read, I wanted to find something that would benefit my work in all aspects of my life and provide insight into how I could improve my overall measurable output. Among a list of choices, I came across *Deep Work* by Cal Newport, and after reading it, I thoroughly enjoyed its contents! Admittedly, the first half of the book felt a bit sluggish due to its repetitive nature, spending roughly a hundred pages explaining why deep work is so important (*“I get it. Making your life revolve around deep work is necessary. That's why I'm reading the book,”* I thought). However, I then got to the second and very useful half of the book and became incredibly excited about the advice.
 
