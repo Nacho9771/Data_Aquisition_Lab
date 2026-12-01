@@ -1,0 +1,126 @@
+---
+title: "Deep Work: A Guide I Can Actually Use"
+subtitle: "Choose a method, plan a session, and keep track"
+author: "Connor Gordon"
+categories: [Book reflection, Learning, Productivity]
+description: "What I learned from Cal Newport about making focused work a repeatable habit."
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+# Book Reflection: *Deep Work* by Cal Newport
+
+When choosing a book to read, I wanted to find something that would benefit my work in all aspects of my life and provide insight into how I could improve my overall measurable output. Among a list of choices, I came across *Deep Work* by Cal Newport, and after reading it, I thoroughly enjoyed its contents! Admittedly, the first half of the book felt a bit sluggish due to its repetitive nature, spending roughly a hundred pages explaining why deep work is so important (*“I get it. Making your life revolve around deep work is necessary. That's why I'm reading the book,”* I thought). However, I then got to the second and very useful half of the book and became incredibly excited about the advice.
+
+Newport's core idea in Part One is that sustained, distraction-free attention allows us to accomplish demanding work more effectively. He argues that this ability is valuable, increasingly rare, and meaningful. Part Two explains how to put this concept into practice through four rules: “Work Deeply,” “Embrace Boredom,” “Quit Social Media,” and “Drain the Shallows.”
+
+In particular, the section titled “Work Deeply,” the first rule in the book's practical second half, caught my attention because it acted almost like a tutorial on how to focus. I wanted to make instructions that I could actually follow and share with close friends and loved ones who could also benefit from the advice. Advice on how to concentrate is easy to agree with, but having a practical way to begin, track your progress, and consistently enter a flow state is incredibly valuable.
+
+------------------------------------------------------------------------
+
+## Which Deep Work Strategy is for You?
+
+Newport describes four approaches to achieve deep work. These four ways are different ways to organize focused work around your circumstances:
+
+| Method | How to Perform | Limitations |
+|:-----------------|:---------------------------|:-------------------------|
+| **Monastic** | Radically reduce shallow obligations to concentrate on one clearly defined professional pursuit - lock yourself in a room for hours, days, or weeks on end. | Requires unusual control over responsibilities and availability. This method would be achievable only by those that logistically control their job almost completely. |
+| **Bimodal** | Alternate substantial stretches devoted to depth with periods open to other obligations. This can be over a few days, weeks, or months, but Newport describes deep stretches of at least a full day being the most efficient. | Difficult to implement when responsibilities require daily availability. Those approaching this have to be able to arrange work and family responsibilities around those periods. |
+| **Rhythmic** | Make focused sessions a regular habit, often with a consistent starting time - Newport mentions making room in the morning before any other obligation starts. | Requires protecting a recurring place in the schedule - this method is a lot more feasible and he recommends this to those that have a more traditional job. |
+| **Journalistic** | Switch into deep work whenever openings appear - Newport mentions an author that locks himself in a room for a couple hours when he can, or planning out moments of deep work throughout the week when available. | Requires practice; Newport warns that it is difficult for beginners because they need a mastery of switching into deep focus mode. |
+
+Brian Chappell is a great example of the rhythmic approach. While balancing a full-time job, a young child, and a dissertation, he initially struggled to fit writing into spare time and wrote only one additional dissertation chapter over the course of a year - vastly underperforming his previous output. Establishing a consistent early-morning routine helped him make regular progress, and even inspired him to wake up earlier and earlier to write more. The lesson I would take is to give demanding work a dependable place in the day - His particular strategy is something I thought I could adapt to my own schedule!
+
+For me, the rhythmic method would be a useful starting point, where I can start by choosing blocks of deep work outside of class. I am constantly and easily distracted, so waiting for a spare moment also means repeatedly deciding whether to start or not. Scheduling time would remove this decision making, which convinces me that I should try the rhythmic approach (and should not start with the journalistic approach).
+
+------------------------------------------------------------------------
+
+## How to Create A Routine
+
+I made these notes while reading Newport's “Ritualize,” “Execute Like a Business,” and “Be Lazy” sections.
+
+### 1. Set a Specific Goal
+
+Choose an outcome (or outcomes) worth sustained effort. Newport recommends creating a small number of important goals too so that study sessions have a clear purpose.
+
+**Example Goal**: Create the "Routine" section of the Book Blog within a 50 minute window
+
+### 2. Schedule Sessions on a Calendar
+
+Choose the start, finish, and location before beginning. You can also write down the task for each session, like "Research the background and importance of RCPP in the statistical scientific community." This description helps return back to the purpose of the study session if your mind wanders.
+
+**Example Session**: My sessions would be 50-minute sessions spread out in intervals at a library desk, repeated at a realistic time on several days of the week.
+
+### 3. Make the Conditions for Your Focus
+
+Newport's ritual addresses where and how long to work, how to work during the session, and what support the work needs. This could also mean you document the things you accomplish on a piece of paper.
+
+**Example Conditions**:
+
+- Keep your phone on Do Not Disturb and out of reach
+- Close unnecessary tabs
+- Open only the notes and materials needed for the task
+- Decide which internet resources are relevant before starting
+- Have water and other materials available near you
+
+### 4. Record Total Focused Time
+
+Newport distinguishes the outcome you ultimately want from a behavior you can control now. He suggests to track time spent working deeply toward the important goal so that you can definitively measure your progress. One method he mentions is that you can record weekly hours on a visible sheet and mark significant milestones that you accomplish. Another suggestion he makes is that you can also record the actual amount of time focused (vs the amount of time planned) to keep yourself accountable.
+
+**Example Record**:
+
+``` txt
+Date:
+Task:
+Planned Minutes:
+Actual Focused Time:
+Next Step:
+```
+
+### 5. Weekly Review
+
+Review the records once a week and ask yourself the following questions:
+
+*Did the sessions happen?*
+
+*What interrupted your sessions?*
+
+*Did the work move the goal forward?*
+
+For starters, choose one adjustment and schedule the next week as to not overload yourself.
+
+Newport emphasizes that you need to keep yourself accountable, and this is a good way to do it independently. You can also do it with a family member or friend, where you share your goals with them, what you could have done better, and what you plan to do the next week.
+
+### 6. Make a Future Plan
+
+At the end of the workday, capture unfinished tasks, review deadlines, and plan the next day. Newport's shutdown ritual ends with a clear cue that work is finished. For me, writing the next action would make stopping easier because I would know how to begin again.
+
+------------------------------------------------------------------------
+
+## Applications to Data Science
+
+While these methods are incredibly useful in all aspects of life, they are particularly valuable in data science. Especially when leveraging LLMs, data scientists need time to understand generated code, examine assumptions and missing values, verify whether joins altered observations, and independently explain results. A data scientist who leverages deep work can make meaningful contributions to the field and produce higher-level results that surpass what an LLM alone can accomplish.
+
+For these reasons, I plan to implement focused sessions myself. Useful goals might include understanding why a model performs poorly or determining whether the data acquisition process serves the project's main objective. Producing more would mean little if I overlooked fundamental concerns like these, something that frequently happens when relying on artificial intelligence. Deep work can support responsible data science by allowing time for careful validation, innovative thinking, developing domain knowledge, and more effective collaboration.
+
+## Summary of Other Topics
+
+While I touched a lot on the chapter of "Work Deeply," Newport strengthens his instructions with other important things to practice.
+
+“Embrace Boredom” treats concentration as a skill that requires practice, encouraging readers to schedule access to distractions rather than resort to them whenever work becomes uncomfortable. Without becoming comfortable with boredom, deep work sessions will be far less effective. “Quit Social Media” asks whether a tool's benefits meaningfully support important goals relative to its costs, providing examples of how eliminating social media can be a simple way to improve focus. Finally, “Drain the Shallows” addresses how routine obligations can easily consume the majority of people's time, encouraging readers to use flexible time-blocking strategies to prioritize demanding work while accommodating unavoidable shallow tasks and changing circumstances.
+
+## Concerns and Disagreements
+
+These are great instructions on how to be focused and effective, but it is dangerous to assume that every minute of focused energy is productive. Minutes, hours, or even days of deep work might not improve your understanding or bring you closer to your goal. However, I believe the purpose of these methods is to create the optimal environment for accomplishing goals, rather than guaranteeing success.
+
+Some of the more restrictive examples also made me worry about loneliness and fulfillment. Personally, I would struggle to maintain a method that improved my productivity and thinking while leaving me socially deprived and absent from my personal life. Newport addresses this concern by explaining how collaboration, such as researchers working together on a shared problem, can deepen thought while fulfilling social needs. He also emphasizes the importance of downtime in his section on purposely being lazy. My criticism, therefore, concerns the trade-offs of adopting these methods too rigidly. I fear that those who isolate themselves in pursuit of a goal may neglect friendships and familial obligations. Even if it is less optimal for productivity, I would want to preserve time for friends and loved ones, meaningful conversations, and rest. Choosing a realistic schedule, making time for deep thinking, and keeping an honest log seems much more manageable. I would measure success by whether I learn more, follow through more consistently, and still have room for the rest of my life.
+
+This was a fantastic book for those who want to improve their concentration and mental capacity to create. I deeply related to many points made in *Deep Work*, as I too struggle with compulsively checking social media and email, finding satisfaction in completing shallow tasks, and thinking outside the box as I once could. I plan to implement these strategies and hold myself accountable. After my self-experiment, I will determine whether I would recommend these methods to others who struggle to focus!
+
+------------------------------------------------------------------------
+
+#### References
+
+Newport, Cal. *Deep Work: Rules for Focused Success in a Distracted World*. Grand Central Publishing, 2016
